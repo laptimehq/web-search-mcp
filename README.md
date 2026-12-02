@@ -22,6 +22,8 @@
 
 Web Search MCP gives your AI assistant live access to the web. It searches and reads the top pages as Markdown, crawls whole websites and docs into clean text for answers and RAG, and finds emails, phone numbers and social links on company sites. Results come back as structured rows it can cite.
 
+![Claude Code searches the web through Web Search MCP and answers with a table of open-source Notion alternatives](assets/demo.gif)
+
 ## Set up with your AI agent
 
 Paste this repository's URL into Claude Code, Codex, Cursor or another agent and ask it to set up Web Search MCP. The steps below are written so your agent can follow them.
