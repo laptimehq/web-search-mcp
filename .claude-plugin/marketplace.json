@@ -1,0 +1,35 @@
+{
+  "name": "web-search-mcp",
+  "owner": {
+    "name": "Laptime",
+    "url": "https://github.com/laptimehq"
+  },
+  "metadata": {
+    "description": "Web Search MCP tools and skill for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "web-search",
+      "source": "./",
+      "description": "Web search MCP server for AI agents: search results with snippets and dates, top pages and whole websites as clean Markdown, and contact details. For Claude, ChatGPT, Cursor and VS Code. No search API key.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Laptime"
+      },
+      "homepage": "https://github.com/laptimehq/web-search-mcp",
+      "license": "MIT",
+      "keywords": [
+        "the web",
+        "mcp",
+        "apify",
+        "web-search",
+        "search-api",
+        "web-scraping",
+        "crawler",
+        "markdown",
+        "rag"
+      ],
+      "category": "data"
+    }
+  ]
+}

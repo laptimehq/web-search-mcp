@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "web-search": {
+      "url": "https://mcp.apify.com/?tools=fetch-actor-details,get-actor-run,get-dataset-items,laptime/web-search,laptime/website-content-crawler,laptime/contact-details-scraper"
+    }
+  }
+}
