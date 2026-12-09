@@ -65,15 +65,15 @@ Paste this repository's URL into Claude Code, Codex, Cursor or another agent and
 
 | Tool | What you get | Store page |
 |---|---|---|
-| **Web search** | Results with title, URL, snippet, position and date, and the top pages as Markdown. | [web-search](https://apify.com/laptime/web-search?utm_source=github&utm_medium=mcp) |
-| **Website crawler** | Websites, docs and blogs to clean Markdown and text: menus, footers and cookie banners removed, JavaScript pages and PDFs included. | [website-content-crawler](https://apify.com/laptime/website-content-crawler?utm_source=github&utm_medium=mcp) |
-| **Contact details** | Emails, phone numbers and social profiles from company websites. | [contact-details-scraper](https://apify.com/laptime/contact-details-scraper?utm_source=github&utm_medium=mcp) |
+| **Web search** | Results with title, URL, snippet, position and date, and the top pages as Markdown. | [web-search](https://apify.com/laptime/web-search?utm_source=github&utm_medium=mcp&fpr=0ojymf) |
+| **Website crawler** | Websites, docs and blogs to clean Markdown and text: menus, footers and cookie banners removed, JavaScript pages and PDFs included. | [website-content-crawler](https://apify.com/laptime/website-content-crawler?utm_source=github&utm_medium=mcp&fpr=0ojymf) |
+| **Contact details** | Emails, phone numbers and social profiles from company websites. | [contact-details-scraper](https://apify.com/laptime/contact-details-scraper?utm_source=github&utm_medium=mcp&fpr=0ojymf) |
 
 All tools are read-only. They never post, message, follow or buy anything.
 
 ## Quick start
 
-1. **Create a free [Apify account](https://console.apify.com/sign-up?utm_source=github&utm_medium=mcp)** if you do not have one.
+1. **Create a free [Apify account](https://console.apify.com/sign-up?utm_source=github&utm_medium=mcp&fpr=0ojymf)** if you do not have one.
 2. **Add the server to your assistant.** Click a button above, or follow the steps for your client below.
 3. **Sign in with Apify when your assistant asks**, then ask a question such as *"Search the web for this week's reviews of the Framework 13 and summarise what changed, with sources."*
 
@@ -177,7 +177,7 @@ If your client cannot complete the Apify sign-in, send your Apify token as a hea
 
 ## Use it from code
 
-Each tool is also an [Apify Actor](https://apify.com/laptime?utm_source=github&utm_medium=mcp) with a REST API, so you can call it from your own code, a pipeline or an automation, without an assistant. Copy your API token from the [Apify Console integrations page](https://console.apify.com/settings/integrations). The input fields are the same ones the assistant uses; each Store page has an **API** tab with the full input reference.
+Each tool is also an [Apify Actor](https://apify.com/laptime?utm_source=github&utm_medium=mcp&fpr=0ojymf) with a REST API, so you can call it from your own code, a pipeline or an automation, without an assistant. Copy your API token from the [Apify Console integrations page](https://console.apify.com/settings/integrations). The input fields are the same ones the assistant uses; each Store page has an **API** tab with the full input reference.
 
 <details open>
 <summary><b>Python</b></summary>
@@ -271,7 +271,7 @@ Other tools: replace the Actor ID with `laptime/website-content-crawler`, `lapti
 
 ## Example output
 
-One row from a real run of [web-search](https://apify.com/laptime/web-search?utm_source=github&utm_medium=mcp) on Apify (2 December 2026), abridged. Your assistant reads rows like this and answers in plain language.
+One row from a real run of [web-search](https://apify.com/laptime/web-search?utm_source=github&utm_medium=mcp&fpr=0ojymf) on Apify (2 December 2026), abridged. Your assistant reads rows like this and answers in plain language.
 
 ```json
 {
@@ -298,9 +298,9 @@ Most Laptime runs finish in seconds, inside the first tool call. Bigger requests
 
 Pay per result, billed to your Apify account, no start fee. There is no subscription to this repository. Prices on 2 December 2026 (Apify free-plan list prices; paid plans pay less, and each pricing page has the details):
 
-- [Web search](https://apify.com/laptime/web-search/pricing?utm_source=github&utm_medium=mcp): $1 per 1,000
-- [Website crawler](https://apify.com/laptime/website-content-crawler/pricing?utm_source=github&utm_medium=mcp): $1 per 1,000
-- [Contact details](https://apify.com/laptime/contact-details-scraper/pricing?utm_source=github&utm_medium=mcp): $0.99 per 1,000
+- [Web search](https://apify.com/laptime/web-search/pricing?utm_source=github&utm_medium=mcp&fpr=0ojymf): $1 per 1,000
+- [Website crawler](https://apify.com/laptime/website-content-crawler/pricing?utm_source=github&utm_medium=mcp&fpr=0ojymf): $1 per 1,000
+- [Contact details](https://apify.com/laptime/contact-details-scraper/pricing?utm_source=github&utm_medium=mcp&fpr=0ojymf): $0.99 per 1,000
 
 Your assistant controls cost through result caps such as `maxItems`. Ask for a small number first, then scale up. Runs that return nothing are not charged.
 
@@ -337,7 +337,7 @@ Requests go to Apify's hosted MCP server and run on your Apify account. Apify's 
 
 ## More from Laptime
 
-Web Search MCP is built on [Laptime's Apify Actors](https://apify.com/laptime?utm_source=github&utm_medium=mcp): fast, timed scrapers with pay-per-result pricing. You can also run each tool directly on Apify, from its API, or on a schedule.
+Web Search MCP is built on [Laptime's Apify Actors](https://apify.com/laptime?utm_source=github&utm_medium=mcp&fpr=0ojymf): fast, timed scrapers with pay-per-result pricing. You can also run each tool directly on Apify, from its API, or on a schedule.
 
 - [Instagram MCP](https://github.com/laptimehq/instagram-mcp): Instagram data for your AI assistant.
 - [Reddit MCP](https://github.com/laptimehq/reddit-mcp): Reddit for your AI assistant.
